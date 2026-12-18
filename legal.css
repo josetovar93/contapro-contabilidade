@@ -1,0 +1,175 @@
+
+/* PÁGINAS LEGAIS - CONTAPRO */
+/* Identidade visual: sóbria e institucional */
+
+.legal-page {
+  min-height: 70vh;
+  padding: 85px 0 100px;
+  background: #F1F0EC;
+}
+
+.legal-container {
+  max-width: 900px;
+  padding: 55px 65px;
+  background: #FFFFFF;
+  border: 1px solid #DDDAD3;
+  box-shadow: 0 18px 50px rgba(41, 52, 59, .07);
+}
+
+.legal-container h1 {
+  margin: 18px 0 12px;
+  color: #29343B;
+  font: 800 clamp(34px, 4vw, 48px)/1.2 var(--heading);
+  letter-spacing: -1.8px;
+}
+
+.legal-container h1 em {
+  color: #9A8060;
+  font-style: normal;
+}
+
+.legal-updated {
+  margin-bottom: 30px;
+  color: #918B82;
+  font-size: 13px;
+}
+
+.legal-intro {
+  margin-bottom: 42px;
+  padding: 22px 25px;
+  border-left: 4px solid #9A8060;
+  background: #F6F4F0;
+  color: #59636A;
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.legal-section {
+  margin-bottom: 34px;
+}
+
+.legal-section h2,
+.legal-contact h2 {
+  margin: 0 0 13px;
+  color: #29343B;
+  font: 700 21px/1.4 var(--heading);
+  letter-spacing: -.4px;
+}
+
+.legal-section p,
+.legal-section li,
+.legal-contact p {
+  color: #59636A;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.legal-section p {
+  margin: 0 0 13px;
+}
+
+.legal-section ul {
+  padding-left: 24px;
+  margin: 12px 0 18px;
+}
+
+.legal-section li {
+  padding-left: 5px;
+  margin-bottom: 7px;
+}
+
+.legal-section a,
+.legal-contact a {
+  color: #89704F;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.legal-contact {
+  margin-top: 45px;
+  padding: 27px;
+  background: #F6F4F0;
+  border: 1px solid #DDDAD3;
+}
+
+.legal-contact p {
+  margin: 0 0 10px;
+}
+
+.legal-back {
+  display: inline-block;
+  margin-top: 35px;
+  color: #89704F;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.legal-back:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 820px) {
+  .legal-page {
+    padding: 45px 0 65px;
+  }
+
+  .legal-container {
+    padding: 35px 28px;
+  }
+
+  .legal-container h1 {
+    font-size: 36px;
+  }
+
+  .legal-section h2,
+  .legal-contact h2 {
+    font-size: 19px;
+  }
+
+  .legal-section p,
+  .legal-section li,
+  .legal-contact p,
+  .legal-intro {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 540px) {
+  .legal-page {
+    padding: 25px 0 45px;
+  }
+
+  .legal-container {
+    padding: 28px 20px;
+  }
+
+  .legal-container h1 {
+    font-size: 32px;
+    letter-spacing: -1.2px;
+  }
+
+  .legal-intro {
+    padding: 17px;
+  }
+
+  .legal-section {
+    margin-bottom: 28px;
+  }
+
+  .legal-section h2,
+  .legal-contact h2 {
+    font-size: 18px;
+  }
+
+  .legal-section p,
+  .legal-section li,
+  .legal-contact p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .legal-contact {
+    padding: 20px;
+  }
+}
